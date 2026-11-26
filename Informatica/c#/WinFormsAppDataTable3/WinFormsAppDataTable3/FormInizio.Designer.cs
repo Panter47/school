@@ -31,6 +31,7 @@
             dataGridViewOrdini = new DataGridView();
             labelInfo = new Label();
             buttonChiudi = new Button();
+            ButtonStronzo = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridViewOrdini).BeginInit();
             SuspendLayout();
             // 
@@ -66,11 +67,22 @@
             buttonChiudi.Text = "&Chiudi";
             buttonChiudi.Click += buttonChiudi_Click;
             // 
+            // ButtonStronzo
+            // 
+            ButtonStronzo.Location = new Point(529, 363);
+            ButtonStronzo.Name = "ButtonStronzo";
+            ButtonStronzo.Size = new Size(94, 29);
+            ButtonStronzo.TabIndex = 3;
+            ButtonStronzo.Text = "Stronzo";
+            ButtonStronzo.UseVisualStyleBackColor = true;
+            ButtonStronzo.Click += ButtonStronzo_Click;
+            // 
             // FormInizio
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(920, 420);
+            Controls.Add(ButtonStronzo);
             Controls.Add(dataGridViewOrdini);
             Controls.Add(labelInfo);
             Controls.Add(buttonChiudi);
@@ -88,5 +100,6 @@
         private DataGridView dataGridViewOrdini;
         private Label labelInfo;
         private Button buttonChiudi;
+        private Button ButtonStronzo;
     }
 }

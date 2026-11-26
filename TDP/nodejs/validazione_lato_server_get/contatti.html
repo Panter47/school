@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #333;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #007bff;
+        }
+
+        textarea {
+            resize: vertical;
+            max-width: 100%;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        button {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button[type="submit"] {
+            background-color: #007bff;
+            color: white;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        button[type="reset"] {
+            background-color: #6c757d;
+            color: white;
+        }
+
+        button[type="reset"]:hover {
+            background-color: #5a6268;
+        }
+
+        .error {
+            color: red;
+            font-weight: bold;
+            margin-left: 8px;
+            font-size: 13px;
+        }
+
+        .home {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Contatti</h1>
+        <form id="myForm" action="/contatti.html" method="post">
+            <label for="cognome">Cognome:</label>
+            <input type="text" id="cognome" name="cognome" size="40" maxlength="40">
+            <span class="error" id="error-cognome"></span>
+            <br><br>
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" size="30" maxlength="30">
+            <span class="error" id="error-nome"></span>
+            <br><br>
+
+            <label for="matricola">Matricola:</label>
+            <input type="text" id="matricola" name="matricola" size="12" maxlength="12">
+            <span class="error" id="error-matricola"></span>
+            <br><br>
+
+            <label for="regione">Regione di residenza:</label>
+            <select id="regione" name="regione">
+                <option value="">-- Seleziona --</option>
+                <option value="valleAosta">Valle d'Aosta</option>
+                <option value="piemonte">Piemonte</option>
+                <option value="liguria">Liguria</option>
+                <option value="lombardia">Lombardia</option>
+                <option value="trentino">Trentino-Alto Adige</option>
+                <option value="veneto">Veneto</option>
+                <option value="friuli">Friuli Venezia Giulia</option>
+                <option value="emilia">Emilia-Romagna</option>
+                <option value="toscana">Toscana</option>
+                <option value="umbria">Umbria</option>
+                <option value="marche">Marche</option>
+                <option value="lazio">Lazio</option>
+                <option value="abruzzo">Abruzzo</option>
+                <option value="molise">Molise</option>
+                <option value="campania">Campania</option>
+                <option value="puglia">Puglia</option>
+                <option value="basilicata">Basilicata</option>
+                <option value="calabria">Calabria</option>
+                <option value="sicilia">Sicilia</option>
+                <option value="sardegna">Sardegna</option>
+            </select>
+            <span class="error" id="error-regione"></span>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" size="30" maxlength="30">
+            <span class="error" id="error-email"></span>
+            <br><br>
+
+            <label for="telefono">Telefono:</label>
+            <input type="text" id="telefono" name="telefono" size="15" maxlength="15">
+            <span class="error" id="error-telefono"></span>
+            <br><br>
+
+            <label for="richieste">Richieste particolari:</label>
+            <textarea name="richieste" id="richieste" rows="12" cols="60"></textarea>
+            <span class="error" id="error-richieste"></span>
+
+            <div id="buttons" class="buttons">
+                <button type="submit">Invia</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+        <a class="home" href="/">Torna alla home</a>
+    </div>
+</body>
+</html>

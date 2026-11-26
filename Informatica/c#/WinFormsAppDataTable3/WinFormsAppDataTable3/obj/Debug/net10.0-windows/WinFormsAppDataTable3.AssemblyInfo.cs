@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WinFormsAppDataTable3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6a4cb74e2f9ff9eac0fc1b67ffb608c0e9eda16")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+700ee5a83abea1b3fad3d1e6f24781cfeb3c4e29")]
 [assembly: System.Reflection.AssemblyProductAttribute("WinFormsAppDataTable3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WinFormsAppDataTable3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

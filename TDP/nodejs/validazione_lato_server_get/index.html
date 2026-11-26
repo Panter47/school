@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GigaWebIIIBI</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #222;
+            font-size: 12px;
+        }
+
+        .page {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        header {
+            background-color: #0000cc;
+            padding: 14px 10px;
+        }
+
+        header h1 {
+            color: #ffffff;
+            font-size: 24px;
+        }
+
+        header h1 span {
+            color: #66ccff;
+        }
+
+        /* menu */
+        nav {
+            background-color: #eeeeee;
+            border-bottom: 1px solid #cccccc;
+            text-align: right;
+            padding: 8px 15px;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 11px;
+        }
+
+        nav a.attivo {
+            color: #0000cc;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .briciole {
+            padding: 10px 15px 0 15px;
+            font-size: 10px;
+            font-weight: bold;
+            color: #0000cc;
+        }
+
+        /* layout a due colonne */
+        .contenuto {
+            display: flex;
+            gap: 20px;
+            padding: 15px;
+        }
+
+        .principale {
+            flex: 3;
+        }
+
+        .laterale {
+            flex: 1;
+            min-width: 180px;
+        }
+
+        h2 {
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .foto {
+            width: 100%;
+            height: 170px;
+            background: linear-gradient(135deg, #b5651d, #e8b27a 50%, #8a9a5b);
+            margin-bottom: 15px;
+        }
+
+        .principale p {
+            font-size: 10px;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .principale ul {
+            font-size: 10px;
+            margin: 0 0 12px 25px;
+            line-height: 1.6;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #66bb44;
+            margin: 12px 0;
+        }
+
+        /* colonna laterale */
+        .miniature {
+            display: flex;
+            gap: 4px;
+            margin: 8px 0 14px 0;
+        }
+
+        .miniatura {
+            flex: 1;
+            height: 55px;
+            color: #ffffff;
+            font-size: 9px;
+            text-align: center;
+            padding-top: 40px;
+        }
+
+        .miniatura.uno {
+            background: linear-gradient(135deg, #1565c0, #64b5f6);
+        }
+
+        .miniatura.due {
+            background: linear-gradient(135deg, #2e7d32, #81c784);
+        }
+
+        .box {
+            border: 1px dotted #0000cc;
+            padding: 10px;
+        }
+
+        .box h2 {
+            margin-bottom: 6px;
+        }
+
+        .box p {
+            font-size: 9px;
+            line-height: 1.5;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1>GigaWeb<span>IIIBI</span></h1>
+        </header>
+
+        <nav>
+            <a href="/contatti.html">Contatti</a>
+            <a href="#" class="attivo">Cosa facciamo</a>
+            <a href="#">Chi siamo</a>
+            <a href="#">Novità</a>
+            <a href="/">Home</a>
+        </nav>
+
+        <div class="briciole">Home</div>
+
+        <div class="contenuto">
+            <div class="principale">
+                <h2>Benvenuti!</h2>
+                <div class="foto"></div>
+
+                <p>La nostra azienda di fantasia GigaWebIIIBI si trova a Ferrara (foto) e vanta un'esperienza decennale nella creazione di siti e portali Web a livello nazionale ed internazionale. Ci occupiamo di:</p>
+                <ul>
+                    <li>Siti Web Responsive</li>
+                    <li>Posizionamento sui motori di ricerca</li>
+                    <li>Web banner statici e dinamici</li>
+                    <li>Grafica, animazioni e fotoritocco</li>
+                </ul>
+
+                <hr>
+
+                <h2>Articolo 1</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua.</p>
+            </div>
+
+            <div class="laterale">
+                <h2>Immagini con link</h2>
+                <div class="miniature">
+                    <div class="miniatura uno">Pagina 1</div>
+                    <div class="miniatura due">Pagina 2</div>
+                </div>
+
+                <div class="box">
+                    <h2>Box</h2>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -33,5 +33,10 @@ namespace WinFormsAppDataTable3
         {
             Close();
         }
+
+        private void ButtonStronzo_Click(object sender, EventArgs e)
+        {
+            
+        }
     }
 }
